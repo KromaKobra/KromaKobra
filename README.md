@@ -29,12 +29,12 @@ I build, explore security, and write down what I learn.</p>
 <div align="center">
 
 <p><sub>LANGUAGES &amp; DESKTOP</sub></p>
-<a href="https://github.com/syvixor/skills-icons">
+<a href="https://github.com/KromaKobra?tab=repositories">
   <img src="https://skills.syvixor.com/api/icons?i=python,cpp,qtwidgets,sqlite&amp;perline=4&amp;radius=40" alt="Python, C++, and Qt" />
 </a>
 
 <p><sub>LINUX &amp; TOOLS</sub></p>
-<a href="https://github.com/syvixor/skills-icons">
+<a href="https://github.com/KromaKobra?tab=repositories">
   <img src="https://skills.syvixor.com/api/icons?i=archlinux,nixos,bash,vscode,git,github&amp;perline=6&amp;radius=40" alt="Arch Linux, Bash, Git, and GitHub" />
 </a>
 
