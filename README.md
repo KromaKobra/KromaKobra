@@ -4,7 +4,7 @@ Palette: charcoal #171113 · coral #FF7A70 · cream #F8E7DF.
 -->
 
 <p align="center">
-  <img src="./profile-banner-v1.png" width="100%" alt="Hi! I'm KROMA" />
+  <img src="./profile-banner-v2.png" width="100%" alt="Kroma Kobra" />
 </p>
 
 <div align="center">
