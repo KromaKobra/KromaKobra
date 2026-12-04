@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./profile-banner-v2.png" width="100%" alt="Kroma Kobra" />
+  <a href="https://kromakobra.com"><img src="./profile-banner-v2.png" width="100%" alt="Kroma Kobra" />
 </p>
 
 <p align="center">
