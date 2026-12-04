@@ -18,26 +18,26 @@
 
 ### Apps
 
-<a href="https://github.com/KromaKobra/kroma-player"><img src="./icons/kroma-player.png" width="48" height="48" align="left" alt="Kroma Player logo" /></a>**[Kroma Player](https://github.com/KromaKobra/kroma-player)**&nbsp;&nbsp;`Python` `QML` `SQLite`<br />
+<a href="https://github.com/KromaKobra/kroma-player"><img src="./icons/kroma-player.png?v=2" width="40" height="48" align="left" alt="Kroma Player logo" /></a>**[Kroma Player](https://github.com/KromaKobra/kroma-player)**&nbsp;&nbsp;`Python` `QML` `SQLite`<br />
 A desktop library manager for local music.
 
-<a href="https://github.com/KromaKobra/cedarview"><img src="./icons/cedarview.png" width="48" height="48" align="left" alt="CedarView logo" /></a>**[CedarView](https://github.com/KromaKobra/cedarview)**&nbsp;&nbsp;`C++` `Android` `QML`<br />
+<a href="https://github.com/KromaKobra/cedarview"><img src="./icons/cedarview.png?v=2" width="40" height="48" align="left" alt="CedarView logo" /></a>**[CedarView](https://github.com/KromaKobra/cedarview)**&nbsp;&nbsp;`C++` `Android` `QML`<br />
 Your myCU info in one place. An Android app for Cedarville students, on Google Play.
 
-<a href="https://github.com/KromaKobra/ffgui"><img src="./icons/ffgui.png" width="48" height="48" align="left" alt="FFgui logo" /></a>**[FFgui](https://github.com/KromaKobra/ffgui)**&nbsp;&nbsp;`C++` `QML` `ffmpeg`<br />
+<a href="https://github.com/KromaKobra/ffgui"><img src="./icons/ffgui.png?v=2" width="40" height="48" align="left" alt="FFgui logo" /></a>**[FFgui](https://github.com/KromaKobra/ffgui)**&nbsp;&nbsp;`C++` `QML` `ffmpeg`<br />
 A multimedia workstation for ffmpeg. Lossless image, audio, and video edits on the fly!
 
-<a href="https://github.com/KromaKobra/krave"><img src="./icons/krave.png" width="48" height="48" align="left" alt="Krave logo" /></a>**[Krave](https://github.com/KromaKobra/krave)**&nbsp;&nbsp;`C++` `QML`<br />
+<a href="https://github.com/KromaKobra/krave"><img src="./icons/krave.png?v=2" width="40" height="48" align="left" alt="Krave logo" /></a>**[Krave](https://github.com/KromaKobra/krave)**&nbsp;&nbsp;`C++` `QML`<br />
 A music visualizer creator. Build stunning visuals for dance beats, then export to video.
 
 ### Developer tools
 
-<a href="https://github.com/KromaKobra/quilt"><img src="./icons/quilt.png" width="48" height="48" align="left" alt="Quilt logo" /></a>**[Quilt](https://github.com/KromaKobra/quilt)**&nbsp;&nbsp;`QML` `C++`<br />
+<a href="https://github.com/KromaKobra/quilt"><img src="./icons/quilt.png?v=2" width="40" height="48" align="left" alt="Quilt logo" /></a>**[Quilt](https://github.com/KromaKobra/quilt)**&nbsp;&nbsp;`QML` `C++`<br />
 A Qt Quick UI kit for modular, panel-based apps, built for user and developer experience.
 
 ### Linux desktop
 
-<a href="https://github.com/KromaKobra/quoil"><img src="./icons/quoil.png" width="48" height="48" align="left" alt="Quoil logo" /></a>**[Quoil](https://github.com/KromaKobra/quoil)**&nbsp;&nbsp;`QML` `Quickshell`<br />
+<a href="https://github.com/KromaKobra/quoil"><img src="./icons/quoil.png?v=2" width="40" height="48" align="left" alt="Quoil logo" /></a>**[Quoil](https://github.com/KromaKobra/quoil)**&nbsp;&nbsp;`QML` `Quickshell`<br />
 A minimal, practical desktop shell configuration for Quickshell.
 
 **[Strike](https://github.com/KromaKobra/strike)**&nbsp;&nbsp;`Lua` `Hyprland`<br />
